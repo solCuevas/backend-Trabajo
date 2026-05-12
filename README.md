@@ -1,6 +1,6 @@
 # Backend 3 – Mocks
 
-Proyecto para la materia Backend 3: Testing y Escalabilidad.
+Proyecto  Testing y Escalabilidad.
 
 ## Endpoints
 - GET /api/mocks/mockingusers
